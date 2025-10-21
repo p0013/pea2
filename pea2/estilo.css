@@ -1,0 +1,80 @@
+*{
+    background-image: url(imagenes/cafe.jpg);
+    background-position: center;
+     box-sizing: border-box;
+}
+
+div{
+      height: 100vh;
+      display: flex;              
+      justify-content: center;    
+      align-items: center;       
+      text-align: center;
+      flex-direction: column;
+      margin: 0;
+}
+p{    
+    margin: 0%;
+    color: white;
+    font-size: 20px;
+   font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+   
+}
+h1{
+    color: white;
+    font-size: 60px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#menu,#redes{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+#menu li a, #redes li a{
+    text-decoration: none;
+    padding: 15px;
+    color: white;
+    display: flex;
+}
+h2{
+    text-align: center;
+    color: white;
+    padding: 0%;
+    border: 0;
+}
+#texto img{
+    width: 200px;
+    margin-bottom: auto;
+}
+#texto{
+    display: flex;
+    flex-direction: row;
+    border: 0%;
+    padding: 0%;
+}
+#parrafo{
+    color: white;
+    margin-bottom: auto;
+}
+.Galeria img{
+    width: 300px;
+   
+}
+.Galeria{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    gap: 20px;
+}
+h1{
+     align-items: center;
+     text-align: center;
+     position:sticky;
+}
+
